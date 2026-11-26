@@ -24,6 +24,14 @@
       "image": "images/uploads/screenshot-129-.png",
       "preview_type": "website",
       "demo_url": "https://sheisgirlfoundation.netlify.app/"
+    },
+    {
+      "title": "Scripture Sage — Bible Quiz Application",
+      "category": "Game",
+      "description": "A JavaFX desktop quiz with 15 randomly selected Bible questions, a 30-second timer for each question, answer feedback, a final score, and a play-again option. It opens maximized and currently draws from a pool of 330 questions.\n\nGame extras include a one-use 50:50 lifeline, fast-answer and streak bonuses, a warning when the timer is nearly out, Bible references after answering newer questions, and a locally saved personal-best score.",
+      "preview_type": "dashboard",
+      "demo_url": "https://github.com/SIKANYIKA-LEWIS/Bible-Quiz-Application",
+      "image": "images/uploads/screenshot-138-.png"
     }
   ]
 }
