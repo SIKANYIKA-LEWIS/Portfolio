@@ -40,6 +40,14 @@
       "demo_url": "https://campusgo26.netlify.app/",
       "image": "images/uploads/screenshot-163-.png",
       "preview_type": "website"
+    },
+    {
+      "title": "95th Lusaka Boys' Brigade Website",
+      "category": "Web Design & Development",
+      "description": "A website developed for the 95th Lusaka Boys' Brigade Company to establish an online presence and make organisational information and resources easily accessible. The website provides information about the company's history, aims, activities, and impact, alongside a gallery showcasing events and a digital library containing useful resources, books, and guides. The design focuses on clear navigation, accessibility, and an organised presentation of information.",
+      "preview_type": "website",
+      "demo_url": "https://95th-lusaka-boys-brigade-company.netlify.app/",
+      "image": "images/uploads/screenshot-164-.png"
     }
   ]
 }
