@@ -32,6 +32,14 @@
       "preview_type": "dashboard",
       "demo_url": "https://github.com/SIKANYIKA-LEWIS/Bible-Quiz-Application",
       "image": "images/uploads/screenshot-138-.png"
+    },
+    {
+      "title": "CampusGo",
+      "category": "Web & Mobile App Development",
+      "description": "CampusGo is a digital campus services platform designed to make everyday life easier for university students. It consists of a web platform and a mobile application, bringing essential student services together in one place. These include parcel sending and receiving, shopping for everyday essentials, pickup services, and accommodation discovery. The solution aims to provide students with convenient access to campus-related services through an accessible and user-friendly digital experience.",
+      "demo_url": "https://campusgo26.netlify.app/",
+      "image": "images/uploads/screenshot-163-.png",
+      "preview_type": "website"
     }
   ]
 }
