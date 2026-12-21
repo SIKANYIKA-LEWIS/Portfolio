@@ -1,157 +1,174 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-document.querySelectorAll(".nav-links a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+// Close Bootstrap mobile nav when a nav link is clicked
+const navMenu = document.getElementById('navMenu');
+if (navMenu) {
+  navMenu.querySelectorAll('.nav-link').forEach((link) => {
+    link.addEventListener('click', () => {
+      const instance = bootstrap.Collapse.getInstance(navMenu);
+      if (instance) instance.hide();
+    });
   });
-});
+}
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// Footer year
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-const sections = document.querySelectorAll("main section[id]");
-const navItems = document.querySelectorAll(".nav-links a");
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      navItems.forEach((item) => {
-        item.classList.toggle("active", item.getAttribute("href") === `#${entry.target.id}`);
-      });
-    }
+// Navbar shadow on scroll
+const nav = document.getElementById('mainNav');
+const backToTop = document.getElementById('backToTop');
+function handleScroll() {
+  const scrolled = window.scrollY > 10;
+  if (nav) nav.classList.toggle('scrolled', scrolled);
+  if (backToTop) backToTop.classList.toggle('show', window.scrollY > 500);
+}
+window.addEventListener('scroll', handleScroll, { passive: true });
+handleScroll();
+
+if (backToTop) {
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-}, { rootMargin: "-35% 0px -55% 0px" });
-sections.forEach((section) => observer.observe(section));
+}
 
-const projectGrid = document.getElementById("projectGrid");
+// Projects (loaded from content/projects.json for easy CMS editing)
+const projectGrid = document.getElementById('projectGrid');
+
 const previewMarks = {
-  dashboard: "▦",
-  excel: "X",
-  payroll: "P",
-  website: "</>",
-  image: "▧",
+  dashboard: '▦',
+  excel: 'X',
+  payroll: 'P',
+  website: '</>',
+  image: '▧',
 };
 
 function safeProjectLink(value) {
-  if (typeof value !== "string" || !value.trim()) return null;
-
+  if (typeof value !== 'string' || !value.trim()) return null;
   try {
     const url = new URL(value.trim(), window.location.href);
-    return ["http:", "https:"].includes(url.protocol) ? value.trim() : null;
+    return ['http:', 'https:'].includes(url.protocol) ? value.trim() : null;
   } catch {
     return null;
   }
 }
 
-function createProjectLink(label, value) {
+function createProjectLink(label, value, iconClass) {
   const href = safeProjectLink(value);
   if (!href) return null;
 
-  const link = document.createElement("a");
-  link.className = "text-link";
+  const link = document.createElement('a');
+  link.className = 'project-link';
   link.href = href;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.textContent = label;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+
+  if (iconClass) {
+    const icon = document.createElement('i');
+    icon.className = iconClass + ' me-1';
+    link.append(icon);
+  }
+  link.append(document.createTextNode(label));
   return link;
 }
 
 function createProjectCard(project) {
-  const card = document.createElement("article");
-  card.className = "project-card";
+  const col = document.createElement('div');
+  col.className = 'col-md-6 col-xl-4';
+
+  const card = document.createElement('article');
+  card.className = 'project-card';
 
   const previewType = Object.hasOwn(previewMarks, project.preview_type)
     ? project.preview_type
-    : "website";
-  const preview = document.createElement("div");
+    : 'website';
+
+  const preview = document.createElement('div');
   preview.className = `project-preview ${previewType}-preview`;
 
-  const placeholder = document.createElement("span");
-  placeholder.className = "project-preview-mark";
-  placeholder.setAttribute("aria-hidden", "true");
+  const placeholder = document.createElement('span');
+  placeholder.className = 'project-preview-mark';
+  placeholder.setAttribute('aria-hidden', 'true');
   placeholder.textContent = previewMarks[previewType];
   preview.append(placeholder);
 
-  if (typeof project.image === "string" && project.image.trim()) {
-    const image = document.createElement("img");
-    image.className = "project-image";
+  if (typeof project.image === 'string' && project.image.trim()) {
+    const image = document.createElement('img');
+    image.className = 'project-image';
     image.src = project.image.trim();
-    image.alt = `${project.title || "Project"} preview`;
-    image.loading = "lazy";
-    image.addEventListener("error", () => image.remove(), { once: true });
+    image.alt = `${project.title || 'Project'} preview`;
+    image.loading = 'lazy';
+    image.addEventListener('error', () => image.remove(), { once: true });
     preview.append(image);
   }
 
-  const info = document.createElement("div");
-  info.className = "project-info";
+  const info = document.createElement('div');
+  info.className = 'project-info';
 
-  if (typeof project.category === "string" && project.category.trim()) {
-    const category = document.createElement("span");
-    category.className = "tag";
+  if (typeof project.category === 'string' && project.category.trim()) {
+    const category = document.createElement('span');
+    category.className = 'project-tag';
     category.textContent = project.category.trim();
     info.append(category);
   }
 
-  const title = document.createElement("h3");
-  title.textContent = typeof project.title === "string" ? project.title : "Untitled project";
+  const title = document.createElement('h3');
+  title.textContent = typeof project.title === 'string' && project.title.trim() ? project.title : 'Untitled project';
   info.append(title);
 
-  if (typeof project.description === "string" && project.description.trim()) {
-    const description = document.createElement("p");
+  if (typeof project.description === 'string' && project.description.trim()) {
+    const description = document.createElement('p');
     description.textContent = project.description.trim();
     info.append(description);
   }
 
-  const links = document.createElement("div");
-  links.className = "project-links";
-  const demoLink = createProjectLink("Live Demo ↗", project.demo_url);
-  const sourceLink = createProjectLink("Source Code ↗", project.source_url);
+  const links = document.createElement('div');
+  links.className = 'project-links';
+  const demoLink = createProjectLink('Live Demo', project.demo_url, 'bi bi-box-arrow-up-right');
+  const sourceLink = createProjectLink('Source Code', project.source_url, 'bi bi-github');
   if (demoLink) links.append(demoLink);
   if (sourceLink) links.append(sourceLink);
   if (links.childElementCount) info.append(links);
 
   card.append(preview, info);
-  return card;
+  col.append(card);
+  return col;
+}
+
+function showProjectsMessage(message, isError) {
+  projectGrid.replaceChildren();
+  const col = document.createElement('div');
+  col.className = 'col-12';
+  const p = document.createElement('div');
+  p.className = 'projects-status' + (isError ? ' error' : '');
+  p.textContent = message;
+  col.append(p);
+  projectGrid.append(col);
 }
 
 async function loadProjects() {
   if (!projectGrid) return;
 
   try {
-    const response = await fetch("content/projects.json", { cache: "no-store" });
+    const response = await fetch('content/projects.json', { cache: 'no-store' });
     if (!response.ok) throw new Error(`Project data request failed (${response.status})`);
 
     const data = await response.json();
-    if (!Array.isArray(data.projects)) throw new Error("Project data must contain a projects list");
+    if (!Array.isArray(data.projects)) throw new Error('Project data must contain a projects list');
 
     projectGrid.replaceChildren();
+
     if (data.projects.length === 0) {
-      const emptyState = document.createElement("p");
-      emptyState.className = "projects-status";
-      emptyState.textContent = "New work is on the way. In the meantime, let's talk about your project.";
-      const contactLink = document.createElement("a");
-      contactLink.className = "text-link";
-      contactLink.href = "#contact";
-      contactLink.textContent = "Get in touch ↗";
-      emptyState.append(contactLink);
-      projectGrid.append(emptyState);
+      showProjectsMessage("New projects are being added. In the meantime, feel free to get in touch.");
       return;
     }
 
     data.projects.forEach((project) => {
-      if (project && typeof project === "object") projectGrid.append(createProjectCard(project));
+      if (project && typeof project === 'object') {
+        projectGrid.append(createProjectCard(project));
+      }
     });
   } catch (error) {
-    console.error("Unable to load CMS projects:", error);
-    const errorState = document.createElement("p");
-    errorState.className = "projects-status projects-error";
-    errorState.textContent = "Projects could not be loaded. Please try again later.";
-    projectGrid.replaceChildren(errorState);
+    console.error('Unable to load projects:', error);
+    showProjectsMessage('Projects could not be loaded right now. Please refresh or visit my GitHub profile.', true);
   }
 }
 

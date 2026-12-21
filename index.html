@@ -3,97 +3,516 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lewis Sikanyika — Computer Scientist and Copperbelt University graduate creating websites, software applications, and business automation solutions." />
-  <title>Lewis Sikanyika | Computer Scientist</title>
+  <meta name="description" content="Lewis Sikanyika — Junior Software Developer and Computer Science graduate from Copperbelt University. Experienced in PHP, Laravel, Python, JavaScript, Flutter, databases, and web application development." />
+  <meta name="author" content="Lewis Sikanyika" />
+  <title>Lewis Sikanyika | Junior Software Developer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=10" />
 </head>
-<body>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="brand" href="#home" aria-label="Lewis Sikanyika home">
-        <span>Lewis <b>Sikanyika</b></span>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-light fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">
+        <span class="brand-mark">LS</span>
+        <span class="brand-name">Lewis <b>Sikanyika</b></span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" id="navLinks">
-        <a class="active" href="#home">Home</a><a href="#projects">Featured Projects</a>
-        <a href="#about">About</a><a href="#contact">Contact</a>
-      </nav>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-primary btn-nav" href="#contact">Hire Me</a>
+          </li>
+        </ul>
+      </div>
     </div>
-  </header>
+  </nav>
 
   <main>
-    <section class="hero section-shell" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> Computer scientist <span class="eyebrow-divider">/</span> Lusaka, Zambia</p>
-        <h1>Lewis<br><span>Sikanyika.</span></h1>
-        <h2>Computer Scientist</h2>
-        <p class="hero-description">I am a Computer Science graduate from the Copperbelt University with internship experience in IT support, networking, database management, and web development. Equipped with a solid foundation in computing and problem-solving, with the ability to adapt to new technologies, take on responsibilities, and contribute to organisational goals while remaining eager to learn and develop professionally.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-ghost" href="#contact">Get in touch</a>
-        </div>
-        <div class="social-links" aria-label="Social links">
-          <a href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer" aria-label="GitHub profile" title="GitHub"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-1.87c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.24.92.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
-          <a href="mailto:lewissikanyika35@gmail.com" aria-label="Send email" title="Email"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a href="tel:+260973742538" aria-label="Call Lewis" title="Call"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.49a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z" fill="currentColor"/></svg></a>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="Ideas shaped into useful software">
-        <div class="visual-card">
-          <div class="visual-top"><span>DIGITAL PRACTICE</span><span>01 / 03</span></div>
-          <div class="visual-orbit visual-orbit-one"></div>
-          <div class="visual-orbit visual-orbit-two"></div>
-          <div class="visual-sun"></div>
-          <div class="visual-copy"><span>THOUGHTFUL TECHNOLOGY</span><p>Ideas into<br><em>impact.</em></p></div>
-          <div class="visual-bottom"><span>BUILT FOR PEOPLE. MADE TO LAST.</span><span>↗</span></div>
-        </div>
-        <div class="visual-caption"><span class="caption-line"></span> Clear thinking. Useful software.</div>
-      </div>
-    </section>
 
-    <section class="section-block projects-section" id="projects">
-      <div class="section-shell">
-        <div class="section-heading split-heading">
-          <div><p class="eyebrow">SELECTED WORK</p><h2>Featured Projects</h2><p>A selection of digital products, tools, and ideas brought to life.</p></div>
-          <a class="button button-outline small-button" href="#contact">Work With Me <span>→</span></a>
-        </div>
-        <div class="project-grid" id="projectGrid" aria-live="polite">
-          <p class="projects-status">Loading projects…</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section" id="about">
-      <div class="section-shell about-layout">
-        <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Technology should make life <em>easier.</em></h2><p>I am a Computer Science professional with interests in technology, computing and innovation. My interests extend across software development, database management, networking, data analysis and emerging technologies.</p><p>I enjoy understanding how technology works, exploring different areas of computing and applying technical knowledge to solve real-world problems. I am driven by continuous learning, critical thinking and the desire to develop practical solutions that improve efficiency, support decision-making and create meaningful impact.</p><a class="text-link about-link" href="#contact">More about working together <span>↗</span></a></div>
-        <div class="about-highlights">
-          <p class="highlights-heading">A practical approach</p>
-          <div class="highlight"><span class="highlight-number">01</span><div><b>Start with the problem</b><small>Understand what needs to work better.</small></div></div>
-          <div class="highlight"><span class="highlight-number">02</span><div><b>Build with purpose</b><small>Choose the simplest useful solution.</small></div></div>
-          <div class="highlight"><span class="highlight-number">03</span><div><b>Keep improving</b><small>Make technology clearer and more reliable.</small></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-shell contact-layout">
-        <div class="contact-copy"><p class="eyebrow">HAVE AN IDEA? LET'S TALK.</p><h2>Let's turn ideas into <em>solutions.</em></h2><p>Whether you have a project to build, a problem that needs solving, or an opportunity to collaborate, I'm always open to meaningful conversations and new challenges.</p><p class="contact-emphasis"><strong>Let's connect and make it happen.</strong></p><a class="button button-light" href="mailto:lewissikanyika35@gmail.com"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Start a conversation <span>↗</span></a></div>
-        <div class="contact-details">
-          <div class="contact-icon-links" aria-label="Contact links">
-            <a class="contact-icon-button" href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer" aria-label="GitHub profile" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-1.87c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.67.08-.67 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.24.92.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
-            <a class="contact-icon-button" href="mailto:lewissikanyika35@gmail.com" aria-label="Send email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="contact-icon-button" href="tel:+260973742538" aria-label="Call Lewis" title="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.49a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z" fill="currentColor"/></svg></a>
+    <!-- Hero -->
+    <section class="hero-section" id="home">
+      <div class="hero-glow hero-glow-a"></div>
+      <div class="hero-glow hero-glow-b"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Junior Software Developer <span class="eyebrow-sep">/</span> Lusaka, Zambia</p>
+            <h1 class="hero-title">Hi, I'm <span class="text-accent">Lewis Sikanyika.</span></h1>
+            <p class="hero-lead">I build practical, reliable, and user-focused software solutions.</p>
+            <p class="hero-description">
+              Recent Computer Science graduate from Copperbelt University with hands-on experience in web development, API integration, databases, and IT support. I enjoy turning real-world problems into clean, maintainable applications.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg hero-btn" href="#projects">
+                View My Work <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+              <a class="btn btn-outline-primary btn-lg hero-btn" href="#contact">
+                Get In Touch
+              </a>
+            </div>
+            <div class="hero-meta mt-5">
+              <div class="hero-meta-item">
+                <span class="hero-meta-num">BSc</span>
+                <span class="hero-meta-label">Computer Science</span>
+              </div>
+              <div class="hero-meta-divider"></div>
+              <div class="hero-meta-item">
+                <span class="hero-meta-num">2+</span>
+                <span class="hero-meta-label">Industry Internships</span>
+              </div>
+              <div class="hero-meta-divider"></div>
+              <div class="hero-meta-item">
+                <span class="hero-meta-num">10+</span>
+                <span class="hero-meta-label">Technologies</span>
+              </div>
+            </div>
           </div>
-          <div class="contact-item"><span>Location</span><p>Lusaka, Zambia</p></div>
+          <div class="col-lg-5">
+            <div class="hero-card">
+              <div class="hero-card-top">
+                <span class="hero-card-dot"></span>
+                <span class="hero-card-label">Available for opportunities</span>
+              </div>
+              <div class="hero-avatar-wrap">
+                <div class="hero-avatar">
+                  <span class="hero-avatar-initials">LS</span>
+                </div>
+                <div class="hero-avatar-ring"></div>
+              </div>
+              <h2 class="hero-card-name">Lewis Sikanyika</h2>
+              <p class="hero-card-role">Computer Science Graduate</p>
+              <div class="hero-card-tags">
+                <span class="hc-tag">PHP &amp; Laravel</span>
+                <span class="hc-tag">Python &amp; Django</span>
+                <span class="hc-tag">JavaScript</span>
+                <span class="hc-tag">Flutter</span>
+                <span class="hc-tag">SQL</span>
+              </div>
+              <div class="hero-card-links">
+                <a class="icon-btn" href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer" aria-label="GitHub profile" title="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a class="icon-btn" href="mailto:lewissikanyika35@gmail.com" aria-label="Send email" title="Email">
+                  <i class="bi bi-envelope"></i>
+                </a>
+                <a class="icon-btn" href="tel:+260973742538" aria-label="Call Lewis" title="Phone">
+                  <i class="bi bi-telephone"></i>
+                </a>
+              </div>
+              <a class="btn btn-primary w-100 mt-4" href="mailto:lewissikanyika35@gmail.com">
+                <i class="bi bi-send me-2"></i>Let's Work Together
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+        <i class="bi bi-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section-padding bg-white" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="eyebrow"><span class="eyebrow-line"></span>About Me</p>
+            <h2 class="section-title">Passionate about building <span class="text-accent-serif">useful software.</span></h2>
+            <p class="section-lead mb-4">
+              A recent Computer Science graduate ready to contribute, learn, and grow in a professional development team.
+            </p>
+            <div class="about-info-card">
+              <div class="about-info-row">
+                <span class="about-info-label"><i class="bi bi-geo-alt me-2"></i>Location</span>
+                <span class="about-info-value">Lusaka, Zambia</span>
+              </div>
+              <div class="about-info-row">
+                <span class="about-info-label"><i class="bi bi-mortarboard me-2"></i>Degree</span>
+                <span class="about-info-value">BSc Computer Science</span>
+              </div>
+              <div class="about-info-row">
+                <span class="about-info-label"><i class="bi bi-building me-2"></i>University</span>
+                <span class="about-info-value">Copperbelt University</span>
+              </div>
+              <div class="about-info-row">
+                <span class="about-info-label"><i class="bi bi-briefcase me-2"></i>Status</span>
+                <span class="about-info-value"><span class="status-badge">Open to Work</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="about-content">
+              <p>
+                I am a recent Bachelor of Science in Computer Science graduate from Copperbelt University, Zambia, with a passion for software development and building practical technology solutions.
+              </p>
+              <p>
+                My development experience includes working with PHP-based web applications, supporting backend functionality, integrating APIs, interacting with relational databases and conducting application testing and debugging.
+              </p>
+              <p>
+                During my internship at Daxil Enterprises Technologies, I gained practical exposure to web application development and contributed to the AstraVision Academy educational platform. My subsequent IT internship at Hot FM further strengthened my technical troubleshooting, networking and systems support capabilities.
+              </p>
+              <p class="mb-0">
+                I am continuously developing my skills and exploring modern approaches to software engineering, with a particular interest in building scalable, maintainable and user-focused applications.
+              </p>
+            </div>
+            <div class="row g-3 mt-3">
+              <div class="col-sm-6">
+                <div class="about-highlight">
+                  <div class="about-highlight-icon"><i class="bi bi-code-slash"></i></div>
+                  <div>
+                    <h3>Clean Development</h3>
+                    <p>Focused on readable, maintainable, and practical code.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-highlight">
+                  <div class="about-highlight-icon"><i class="bi bi-people"></i></div>
+                  <div>
+                    <h3>Team Ready</h3>
+                    <p>Comfortable collaborating and adapting in professional environments.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section-padding section-alt" id="skills">
+      <div class="container">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Technical Skills</p>
+            <h2 class="section-title mb-2">A versatile <span class="text-accent-serif">technical toolkit.</span></h2>
+            <p class="section-lead mb-0">The languages, frameworks, and tools I use to build and support software solutions.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-server"></i></div>
+              <h3>Backend Development</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">Laravel</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Django</span>
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">REST APIs</span>
+                <span class="skill-tag">Server-side Logic</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-window"></i></div>
+              <h3>Frontend Development</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Bootstrap</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                <span class="skill-tag">Materialize CSS</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-phone"></i></div>
+              <h3>Mobile Development</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Dart</span>
+                <span class="skill-tag">Flutter</span>
+                <span class="skill-tag">Cross-platform Apps</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-database"></i></div>
+              <h3>Database Management</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">MS SQL Server</span>
+                <span class="skill-tag">SQL Queries</span>
+                <span class="skill-tag">Relational DB Design</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-cloud-check"></i></div>
+              <h3>Backend Services &amp; Version Control</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Supabase</span>
+                <span class="skill-tag">Firebase</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">GitHub</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-bug"></i></div>
+              <h3>Testing &amp; Quality Assurance</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">App Testing</span>
+                <span class="skill-tag">Debugging</span>
+                <span class="skill-tag">Functional Testing</span>
+                <span class="skill-tag">Playwright</span>
+                <span class="skill-tag">Patrol</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="skill-card">
+              <div class="skill-card-icon"><i class="bi bi-hdd-network"></i></div>
+              <h3>IT Infrastructure &amp; Networking</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Hardware/Software Troubleshooting</span>
+                <span class="skill-tag">LAN/WAN</span>
+                <span class="skill-tag">Network Configuration</span>
+                <span class="skill-tag">Network Monitoring</span>
+                <span class="skill-tag">TCP/IP</span>
+                <span class="skill-tag">DHCP &amp; NAT</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-8">
+            <div class="skill-card skill-card-soft h-100">
+              <div class="skill-card-icon"><i class="bi bi-stars"></i></div>
+              <h3>Personal Attributes</h3>
+              <p class="skill-card-note">The qualities I bring to every team and project.</p>
+              <div class="skill-tags">
+                <span class="skill-tag skill-tag-accent">Analytical &amp; Problem-Solving</span>
+                <span class="skill-tag skill-tag-accent">Adaptability</span>
+                <span class="skill-tag skill-tag-accent">Willingness to Learn</span>
+                <span class="skill-tag skill-tag-accent">Teamwork &amp; Collaboration</span>
+                <span class="skill-tag skill-tag-accent">Technical Curiosity</span>
+                <span class="skill-tag skill-tag-accent">Attention to Detail</span>
+                <span class="skill-tag skill-tag-accent">Continuous Professional Development</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section-padding bg-white" id="projects">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-8">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Featured Projects</p>
+            <h2 class="section-title mb-2">Projects that show <span class="text-accent-serif">what I can build.</span></h2>
+            <p class="section-lead mb-0">A selection of work that reflects my problem-solving approach and technical growth.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-outline-primary" href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer">
+              View GitHub <i class="bi bi-github ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4" id="projectGrid" aria-live="polite">
+          <div class="col-12">
+            <div class="projects-status">Loading projects…</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section-padding section-alt" id="experience">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Professional Experience</p>
+            <h2 class="section-title mb-2">Hands-on experience in <span class="text-accent-serif">real environments.</span></h2>
+            <p class="section-lead mb-0">Practical exposure to software development, IT support, and network operations.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="experience-card h-100">
+              <div class="experience-top">
+                <div class="experience-icon"><i class="bi bi-code-square"></i></div>
+                <span class="experience-period">Internship</span>
+              </div>
+              <h3 class="experience-role">Web Developer Intern</h3>
+              <p class="experience-company"><i class="bi bi-building me-2"></i>Daxil Enterprises Technologies <span class="experience-location">· Lusaka, Zambia</span></p>
+              <ul class="experience-list">
+                <li>Assisted in developing backend functionality for web applications.</li>
+                <li>Supported API development and integration.</li>
+                <li>Worked with SQL databases for data storage and retrieval.</li>
+                <li>Participated in application testing, debugging, and maintenance.</li>
+                <li>Contributed to the AstraVision Academy educational platform.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="experience-card h-100">
+              <div class="experience-top">
+                <div class="experience-icon"><i class="bi bi-hdd-network"></i></div>
+                <span class="experience-period">Internship</span>
+              </div>
+              <h3 class="experience-role">IT Intern</h3>
+              <p class="experience-company"><i class="bi bi-building me-2"></i>Hot FM <span class="experience-location">· Lusaka, Zambia</span></p>
+              <ul class="experience-list">
+                <li>Provided technical support for day-to-day IT operations, helping maintain the availability and reliability of organisational IT infrastructure and equipment.</li>
+                <li>Assisted with configuration, deployment, troubleshooting, and maintenance of LAN infrastructure and network-connected equipment.</li>
+                <li>Supported network connectivity troubleshooting involving TCP/IP communication, IP addressing, and LAN connectivity.</li>
+                <li>Gained practical exposure to DHCP services and IP address assignment in supporting network connectivity.</li>
+                <li>Assisted with network connectivity support involving NAT and communication between internal and external networks.</li>
+                <li>Monitored network performance and identified and reported technical irregularities affecting network availability.</li>
+                <li>Diagnosed and resolved hardware and software issues, helping minimise operational disruptions.</li>
+                <li>Collaborated with technical personnel to maintain reliable IT and broadcasting operations.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section-padding bg-white" id="education">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Education</p>
+            <h2 class="section-title mb-2">A solid academic <span class="text-accent-serif">foundation.</span></h2>
+            <p class="section-lead mb-0">Formal training that supports my practical software development skills.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="education-card h-100">
+              <div class="education-icon"><i class="bi bi-mortarboard-fill"></i></div>
+              <div class="education-body">
+                <span class="education-year">Completed: 2026</span>
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p class="education-school">Copperbelt University</p>
+                <p class="education-note"><span class="grade-badge">Credit</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="education-card h-100">
+              <div class="education-icon"><i class="bi bi-award-fill"></i></div>
+              <div class="education-body">
+                <span class="education-year">Completed: 2021</span>
+                <h3>Grade 12 Certificate</h3>
+                <p class="education-school">Highland Secondary School</p>
+                <p class="education-note">Secondary Education</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-padding contact-section" id="contact">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>Get In Touch</p>
+            <h2 class="section-title text-white mb-3">Let's build something <span class="text-accent-serif text-lime">valuable together.</span></h2>
+            <p class="contact-lead">
+              I'm actively looking for junior software development opportunities where I can contribute, learn, and grow. If you're hiring or have a project in mind, I'd love to hear from you.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-light btn-lg hero-btn" href="mailto:lewissikanyika35@gmail.com">
+                <i class="bi bi-envelope me-2"></i>Email Me
+              </a>
+              <a class="btn btn-outline-light btn-lg hero-btn" href="tel:+260973742538">
+                <i class="bi bi-telephone me-2"></i>Call Me
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5 offset-lg-1">
+            <div class="contact-panel">
+              <div class="contact-panel-item">
+                <div class="contact-panel-icon"><i class="bi bi-envelope"></i></div>
+                <div>
+                  <span class="contact-panel-label">Email</span>
+                  <a class="contact-panel-value" href="mailto:lewissikanyika35@gmail.com">lewissikanyika35@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-panel-item">
+                <div class="contact-panel-icon"><i class="bi bi-telephone"></i></div>
+                <div>
+                  <span class="contact-panel-label">Phone</span>
+                  <a class="contact-panel-value" href="tel:+260973742538">+260 973 742 538</a>
+                </div>
+              </div>
+              <div class="contact-panel-item">
+                <div class="contact-panel-icon"><i class="bi bi-github"></i></div>
+                <div>
+                  <span class="contact-panel-label">GitHub</span>
+                  <a class="contact-panel-value" href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer">github.com/SIKANYIKA-LEWIS</a>
+                </div>
+              </div>
+              <div class="contact-panel-item">
+                <div class="contact-panel-icon"><i class="bi bi-geo-alt"></i></div>
+                <div>
+                  <span class="contact-panel-label">Location</span>
+                  <p class="contact-panel-value mb-0">Lusaka, Zambia</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand" href="#home"><span>Lewis <b>Sikanyika</b></span></a><small>© <span id="year"></span> Lewis Sikanyika. All rights reserved.</small><a class="back-to-top" href="#home">Back to top ↑</a></div></footer>
-  <script src="script.js?v=4"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">LS</span>
+          <span class="brand-name">Lewis <b>Sikanyika</b></span>
+        </a>
+        <p class="footer-copy mb-0">&copy; <span id="year"></span> Lewis Sikanyika. Built with care.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/SIKANYIKA-LEWIS" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="mailto:lewissikanyika35@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          <a href="tel:+260973742538" aria-label="Phone"><i class="bi bi-telephone"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top-btn" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
