@@ -242,14 +242,6 @@ a { text-decoration: none; }
   margin-bottom: 1.1rem;
   max-width: 760px;
 }
-.hero-lead {
-  font-size: 1.3rem;
-  font-weight: 600;
-  color: #1e293b;
-  margin-bottom: 1rem;
-  max-width: 640px;
-  line-height: 1.5;
-}
 .hero-description {
   font-size: 1.05rem;
   color: var(--muted);
@@ -985,7 +977,6 @@ a.contact-panel-value:hover { color: #7dd3fc; }
 @media (max-width: 767.98px) {
   .section-padding { padding: 72px 0; }
   .hero-title { font-size: 2.4rem; }
-  .hero-lead { font-size: 1.1rem; }
   .hero-meta { gap: 20px; }
   .hero-meta-divider { display: none; }
   .hero-meta-item { min-width: 90px; }
